@@ -333,7 +333,7 @@ var attributes = {
   </tr><tr style="text-align:center">
     <td><b>Spells</b>:<br/>    <table id="Spells" style="width:100%">
     <tr style="text-align:left">
-      <td>Aid (C2 Ench): Gives touched +1 attacks, +1 saves vs. fear, and 1d8+10 temporary hit points for 17 min</td>
+      <td>Aid (C2 Ench): Gives the touched living creature +1 attacks, +1 saves vs. fear, and 1d8+10 temporary hit points for 17 min</td>
     </tr><tr style="text-align:left">
       <td>Air Walk (C4 Tran): Allows touched to walk on air for 170 min, then float downward 60' per rd for 1d6 rd; winds of over 20 MPH push the target 5' per 5 MPH; training a mount to <i>Air Walk</i> requires a week of work and a DC 25 Handle Animal check</td>
     </tr><tr style="text-align:left">
@@ -349,7 +349,7 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Astral Projection (C9 Necr): Projects self and 8 willing creatures to the Astral Plane; physical bodies are left behind in a state of suspended animation</td>
     </tr><tr style="text-align:left">
-      <td>Atonement (C5 Abju): Restores alignment and holy powers to touched</td>
+      <td>Atonement (C5 Abju): Restores alignment and holy powers to the touched living creature</td>
     </tr><tr style="text-align:left">
       <td>Augury (C2 Divi): Gives a 87% chance of learning the weal or woe outcome of a proposed action up to 30 min in the future</td>
     </tr><tr style="text-align:left">
@@ -369,7 +369,7 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Bless Water (C1 Tran): Changes touched 1 pint of water into holy water (<b>save Will</b> DC 11 negates)</td>
     </tr><tr style="text-align:left">
-      <td>Blindness/Deafness (C3 Necr): R270' Inflicts a choice of permanent blindness or deafness (<b>save Fortitude</b> DC 13 negates)</td>
+      <td>Blindness/Deafness (C3 Necr): R270' Inflicts on a living target a choice of permanent blindness or deafness (<b>save Fortitude</b> DC 13 negates)</td>
     </tr><tr style="text-align:left">
       <td>Break Enchantment (C5 Abju): R65' Allows a successful caster level check (+15 maximum) vs. a DC of 11 + the effect's caster level, or DC 25 for cursed items, to free 17 targets in a 15' radius from enchantments, transmutations, and curses</td>
     </tr><tr style="text-align:left">
@@ -377,11 +377,11 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Calm Emotions (C2 Ench): R270' Pacifies creatures in a 20' radius (<b>save Will</b> DC 13 negates), negating rage and morale bonuses, for concentration up to 17 rd or until any target is attacked</td>
     </tr><tr style="text-align:left">
-      <td>Cause Fear (C1 Necr): R65' Causes a target with up to 5 HD to become frightened and flee for 1d4 rd (<b>save Will</b> DC 11 inflicts shaken for 1 rd)</td>
+      <td>Cause Fear (C1 Necr): R65' Causes a living target with up to 5 HD to become frightened and flee for 1d4 rd (<b>save Will</b> DC 11 inflicts shaken for 1 rd)</td>
     </tr><tr style="text-align:left">
       <td>Cloak Of Chaos (C8 Abju): 17 creatures within 20' inflict confusion on successful lawful attackers (<b>save Will</b> DC 18 negates) for 1 rd and gain a +4 deflection bonus to Armor Class, +4 saves, SR 25 vs. lawful spells and casters, and suppression of possession and mental control, for 17 rd</td>
     </tr><tr style="text-align:left">
-      <td>Command (C1 Ench): R65' Causes the target to obey a command to approach, drop, fall, flee, or halt (<b>save Will</b> DC 12 negates) for 1 rd</td>
+      <td>Command (C1 Ench): R65' Causes the living target to obey a command to approach, drop, fall, flee, or halt (<b>save Will</b> DC 12 negates) for 1 rd</td>
     </tr><tr style="text-align:left">
       <td>Commune (C5 Divi): Contacts agents of None who respond to 17 yes/no questions asked within 17 rd</td>
     </tr><tr style="text-align:left">
@@ -389,7 +389,7 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Consecrate (C2 Evoc): R65' 20' radius gives +3 turn undead, inflicts on undead -1 attacks, damage, and saves, and prevents the creation and summoning of undead, for 34 hr; a shrine to None in the area doubles the spell's effects, while a shrine to a different deity negates the effects but renders the shrine inert</td>
     </tr><tr style="text-align:left">
-      <td>Contagion (C3 Necr): Infects touched with a random disease (<b>save Fortitude</b> DC 13 negates)</td>
+      <td>Contagion (C3 Necr): Infects the touched living creature with a random disease (<b>save Fortitude</b> DC 13 negates)</td>
     </tr><tr style="text-align:left">
       <td>Continual Flame (C3 Evoc): Causes the touched object to emit a permanent heatless torch flame</td>
     </tr><tr style="text-align:left">
@@ -421,9 +421,9 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Daylight (C3 Evoc): Touched object radiates bright light in a 60' radius for 170 min</td>
     </tr><tr style="text-align:left">
-      <td>Death Knell (C2 Necr): Touched creature with negative hit points dies (<b>save Will</b> DC 12 negates), giving self 1d8 temporary hit points, +2 Strength, and +1 caster level for 10 min per target HD</td>
+      <td>Death Knell (C2 Necr): Kills the touched living creature that has negative hit points (<b>save Will</b> DC 12 negates), giving self 1d8 temporary hit points, +2 Strength, and +1 caster level for 10 min per target HD</td>
     </tr><tr style="text-align:left">
-      <td>Death Ward (C4 Necr): Gives touched immunity to death spells, death effects, energy drain, and negative energy effects (<b>save Will</b> DC 14 negates) for 17 min</td>
+      <td>Death Ward (C4 Necr): Gives the touched living creature immunity to death spells, death effects, energy drain, and negative energy effects (<b>save Will</b> DC 14 negates) for 17 min</td>
     </tr><tr style="text-align:left">
       <td>Deathwatch (C1 Necr): 30' cone reveals whether creatures are dead, alive with up to 3 hit points, alive with more than 3 hit points, undead, or animated, for 170 min</td>
     </tr><tr style="text-align:left">
@@ -479,7 +479,7 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Divine Power (C4 Evoc): Gives self BAB +17, +6 Strength, and 17 temporary hit points for 17 rd</td>
     </tr><tr style="text-align:left">
-      <td>Doom (C1 Necr): R270' Makes the target shaken (<b>save Will</b> DC 11 negates), inflicting -2 attacks, damage, saves, and checks, for 17 min</td>
+      <td>Doom (C1 Necr): R270' Makes the living target shaken (<b>save Will</b> DC 11 negates), inflicting -2 attacks, damage, saves, and checks, for 17 min</td>
     </tr><tr style="text-align:left">
       <td>Eagle's Splendor (C2 Tran): Gives touched +4 Charisma (<b>save Will</b> DC 12 negates) for 17 min</td>
     </tr><tr style="text-align:left">
@@ -497,7 +497,7 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Etherealness (C9 Tran): Makes self and 5 willing creatures ethereal for 17 min</td>
     </tr><tr style="text-align:left">
-      <td>Find The Path (C6 Divi): Reveals to the touched creature the most direct route to a specified location, as well how to bypass any traps that would slow progress, (<b>save Will</b> DC 16 negates) for 170 min</td>
+      <td>Find The Path (C6 Divi): Reveals to the touched creature the most direct route to a specified location, as well as how to bypass any traps that would slow progress, (<b>save Will</b> DC 16 negates) for 170 min</td>
     </tr><tr style="text-align:left">
       <td>Find Traps (C2 Divi): Gives self +8 Search to uncover traps for 17 min</td>
     </tr><tr style="text-align:left">
@@ -511,7 +511,7 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Gate (C9 Conj): R270' Creates a 5'-20' diameter disk passage to another plane for concentration up to 17 rd and, at the cost of 1000 XP, allows summoning extraplanar creatures—a named creature, a single creature of a named kind, or up to 34 HD of a named kind; a single creature with up to 34 HD or multiple creatures with up to 17 HD total can be compelled to perform a service</td>
     </tr><tr style="text-align:left">
-      <td>Geas/Quest (C6 Ench): R65' Compels the target to complete a specified task within 17 days, suffering 3d6 HP and sickened (<b>save Fortitude</b> DC 17 HP only) for each 24 hr spent without obeying; the sickness ends 24 hr after resuming the task</td>
+      <td>Geas/Quest (C6 Ench): R65' Compels the living target to complete a specified task within 17 days, suffering 3d6 HP and sickened (<b>save Fortitude</b> DC 17 HP only) for each 24 hr spent without obeying; the sickness ends 24 hr after resuming the task</td>
     </tr><tr style="text-align:left">
       <td>Gentle Repose (C2 Necr): Preserves a touched corpse from decay (<b>save Will</b> DC 12 negates) for 17 days</td>
     </tr><tr style="text-align:left">
@@ -529,7 +529,7 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Greater Planar Ally (C8 Conj): Allows negotiating the purchase of a service from 1-3 extraplanar creatures with a total of up to 18 HD</td>
     </tr><tr style="text-align:left">
-      <td>Greater Restoration (C7 Conj): Dispels magical harm affecting the ability scores of touched, cures all temporary ability damage, restores all drained abilities, removes fatigue and exhaustion, removes temporary negative levels, restores all levels drained within the past 17 weeks, and removes insanity, confusion, and similar mental effects (<b>save Will</b> DC 17 negates)</td>
+      <td>Greater Restoration (C7 Conj): Dispels magical harm affecting the ability scores of touched, cures all temporary ability damage, restores all drained abilities, removes fatigue or exhaustion, removes temporary negative levels, restores all levels drained within the past 17 weeks, and removes insanity, confusion, and similar mental effects (<b>save Will</b> DC 17 negates)</td>
     </tr><tr style="text-align:left">
       <td>Greater Scrying (C7 Divi): Allows self to see, hear, and cast detection and communication spells in a 10' radius around the target (<b>save Will</b> DC 17, modified by familiarity and connection with the target, negates for 24 hr) for 17 hr</td>
     </tr><tr style="text-align:left">
@@ -545,19 +545,19 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Helping Hand (C3 Evoc): Creates a ghostly hand that leads a described target found within 5 miles to self for 17 hr</td>
     </tr><tr style="text-align:left">
-      <td>Heroes' Feast (C6 Conj): R65' Creates food for 17 creatures that cures sickness and disease and gives 1d8+8 temporary hit points, +1 attacks and Will saves, and immunity to poison and fear for 12 hr</td>
+      <td>Heroes' Feast (C6 Conj): R65' Creates food for 17 creatures that cures sickness and disease and gives 1d8+8 temporary hit points, +1 attacks and Will saves, and immunity to poison and fear, for 12 hr</td>
     </tr><tr style="text-align:left">
       <td>Hide From Undead (C1 Abju): Makes 17 touched imperceptible to undead (<b>save Will</b> DC 11 negates; intelligent undead can perceive the target with a successful Will save) for 170 min; turning or touching an undead or attacking any creature ends the spell for all</td>
     </tr><tr style="text-align:left">
       <td>Hold Person (C2 Ench): R270' Paralyzes the target humanoid (<b>save Will</b> DC 13 negates; additional saves each rd end) for 17 rd</td>
     </tr><tr style="text-align:left">
-      <td>Holy Aura (C8 Abju): 17 creatures within 20' blind successful evil attackers (<b>save Fortitude</b> DC 18 negates) and gain a +4 deflection bonus to Armor Class, +4 saves, SR 25 vs. evil spells and casters, suppression of existing mental control or possession, and immunity to new attempts to control or possess, for 17 rd</td>
+      <td>Holy Aura (C8 Abju): 17 creatures within 20' blind successful evil attackers (<b>save Fortitude</b> DC 18 negates) and gain a +4 deflection bonus to Armor Class, +4 saves, SR 25 vs. evil spells and casters, suppression of existing mental control and possession, and immunity to new attempts to control or possess, for 17 rd</td>
     </tr><tr style="text-align:left">
-      <td>Holy Word (C7 Evoc): Inflicts on nongood creatures within 40' a set of effects: banishment for 24 hr on extraplanar creatures (<b>save Will</b> DC 17 -4 negates); killed or destroyed on creatures with up to 7 HD; paralyzed for 1d10 min on creatures with up to 12 HD; blinded for 2d4 rd on creatures with up to 16 HD; deafened for 1d4 rd on creatures with up to 17 HD</td>
+      <td>Holy Word (C7 Evoc): Inflicts on nongood creatures within 40' a set of effects: banishment for 24 hr (<b>save Will</b> DC 17 -4 negates) on extraplanar creatures; killed or destroyed on creatures with up to 7 HD; paralyzed for 1d10 min on creatures with up to 12 HD; blinded for 2d4 rd on creatures with up to 16 HD; deafened for 1d4 rd on creatures with up to 17 HD</td>
     </tr><tr style="text-align:left">
       <td>Imbue With Spell Ability (C4 Evoc): Gives the touched creature with Intelligence of at least 5, Wisdom of at least 9, and 1, 3, or 5 HD the ability to cast 1st, 2x1st, or 2x1st+2nd level spells chosen from self prepared abjuration, divination, and healing cleric spells (<b>save Will</b> DC 14 negates); the <i>Imbue With Spell Ability</i> spell slot cannot be recovered until these spells are cast or dismissed</td>
     </tr><tr style="text-align:left">
-      <td>Implosion (C9 Evoc): R65' Slays 1 target per rd (<b>save Fortitude</b> DC 19 negates) for concentration up to 4 rd</td>
+      <td>Implosion (C9 Evoc): R65' Slays 1 corporeal target per rd (<b>save Fortitude</b> DC 19 negates) for concentration up to 4 rd</td>
     </tr><tr style="text-align:left">
       <td>Inflict Critical Wounds (C4 Necr): Touched suffers 4d8+17 HP (<b>save Will</b> DC 14 half); undead instead regain the same amount</td>
     </tr><tr style="text-align:left">
@@ -581,13 +581,13 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Locate Object (C3 Divi): Reveals the direction of a visualized object or kind of object found within 1080' for 17 min; a sheet of lead blocks the spell</td>
     </tr><tr style="text-align:left">
-      <td>Magic Circle Against Chaos (C3 Abju): Either creates a 10' emanation from the touched creature that suppresses mental control, prevents possession, gives a +2 deflection bonus to Armor Class and +2 saves vs. chaotic creatures (<b>save Will</b> DC 13 negates), and bars contact and entry by nonlawful summoned creatures (SR negates) for 170 min or traps a nonlawful summoned creature (SR negates; additional tests each day end) for 408 hr</td>
+      <td>Magic Circle Against Chaos (C3 Abju): Either creates a 10' emanation from the touched creature that suppresses mental control, prevents possession, gives a +2 deflection bonus to Armor Class and +2 saves vs. chaotic creatures (<b>save Will</b> DC 13 negates), and bars contact and entry by nonlawful summoned creatures (SR negates) for 170 min, or traps a nonlawful summoned creature (SR negates; additional tests each day end) for 408 hr</td>
     </tr><tr style="text-align:left">
-      <td>Magic Circle Against Evil (C3 Abju): Either creates a 10' emanation from the touched creature that suppresses mental control, prevents possession, gives a +2 deflection bonus to Armor Class and +2 saves vs. evil creatures (<b>save Will</b> DC 13 negates), and bars contact and entry by nongood summoned creatures (SR negates) for 170 min or traps a nongood summoned creature (SR negates; additional tests each day end) for 408 hr</td>
+      <td>Magic Circle Against Evil (C3 Abju): Either creates a 10' emanation from the touched creature that suppresses mental control, prevents possession, gives a +2 deflection bonus to Armor Class and +2 saves vs. evil creatures (<b>save Will</b> DC 13 negates), and bars contact and entry by nongood summoned creatures (SR negates) for 170 min, or traps a nongood summoned creature (SR negates; additional tests each day end) for 408 hr</td>
     </tr><tr style="text-align:left">
-      <td>Magic Circle Against Good (C3 Abju): Either creates a 10' emanation from the touched creature that suppresses mental control, prevents possession, gives a +2 deflection bonus to Armor Class and +2 saves vs. good creatures (<b>save Will</b> DC 13 negates), and bars contact and entry by nonevil summoned creatures (SR negates) for 170 min or traps a nonevil summoned creature (SR negates; additional tests each day end) for 408 hr</td>
+      <td>Magic Circle Against Good (C3 Abju): Either creates a 10' emanation from the touched creature that suppresses mental control, prevents possession, gives a +2 deflection bonus to Armor Class and +2 saves vs. good creatures (<b>save Will</b> DC 13 negates), and bars contact and entry by nonevil summoned creatures (SR negates) for 170 min, or traps a nonevil summoned creature (SR negates; additional tests each day end) for 408 hr</td>
     </tr><tr style="text-align:left">
-      <td>Magic Circle Against Law (C3 Abju): Either creates a 10' emanation from the touched creature that suppresses mental control, prevents possession, gives a +2 deflection bonus to Armor Class and +2 saves vs. lawful creatures (<b>save Will</b> DC 13 negates), and bars contact and entry by nonchaotic summoned creatures (SR negates) for 170 min or traps a nonchaotic summoned creature (SR negates; additional tests each day end) for 408 hr</td>
+      <td>Magic Circle Against Law (C3 Abju): Either creates a 10' emanation from the touched creature that suppresses mental control, prevents possession, gives a +2 deflection bonus to Armor Class and +2 saves vs. lawful creatures (<b>save Will</b> DC 13 negates), and bars contact and entry by nonchaotic summoned creatures (SR negates) for 170 min, or traps a nonchaotic summoned creature (SR negates; additional tests each day end) for 408 hr</td>
     </tr><tr style="text-align:left">
       <td>Magic Stone (C1 Tran): Enhances 3 touched stones (<b>save Will</b> DC 11 negates) to attack at +1 and inflict 1d6+1 HP, or 2d6+2 HP vs. undead, within 30 min</td>
     </tr><tr style="text-align:left">
@@ -643,7 +643,7 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Plane Shift (C5 Conj): Transports touched (<b>save Will</b> DC 15 negates) or 8 willing persons joined in a circle to another plane</td>
     </tr><tr style="text-align:left">
-      <td>Poison (C4 Necr): Touched suffers 1d10 points of temporary Constitution damage immediately and again after 1 min (<b>save Fortitude</b> DC 18 negates each)</td>
+      <td>Poison (C4 Necr): Touched living creature suffers 1d10 points of temporary Constitution damage immediately and again after 1 min (<b>save Fortitude</b> DC 18 negates each)</td>
     </tr><tr style="text-align:left">
       <td>Prayer (C3 Ench): Gives allies within 40' +1 attacks, weapon damage, saves, and skill checks, and inflicts -1 of the same on foes, for 17 rd</td>
     </tr><tr style="text-align:left">
@@ -659,7 +659,7 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Purify Food And Drink (C0 Tran): R10' Makes 17 cubic feet of food and water safe to consume (<b>save Will</b> DC 10 negates)</td>
     </tr><tr style="text-align:left">
-      <td>Raise Dead (C5 Conj): Restores a willing soul, dead up to 17 days, to its touched corpse; the target regains 1 hit point per HD, regains 1 point of each ability score taken to 0 before death, becomes cured of nonmagical poison and diseases, irreversibly loses a level (level 1 targets instead irreversibly lose 2 Constitution), and has a 50% chance of losing each prepared spell or unused spell slot</td>
+      <td>Raise Dead (C5 Conj): Restores a willing soul, dead up to 17 days, to its touched corpse; the target regains 1 hit point per HD, regains 1 point of each ability score taken to 0 before death, becomes cured of nonmagical poison and disease, irreversibly loses a level (level 1 targets instead irreversibly lose 2 Constitution), and has a 50% chance of losing each prepared spell or unused spell slot</td>
     </tr><tr style="text-align:left">
       <td>Read Magic (C0 Divi): Allows self to read magical writing and identify <i>Glyphs</i> and <i>Symbols</i> with a successful DC 10 + spell level Spellcraft check for 170 min</td>
     </tr><tr style="text-align:left">
@@ -669,7 +669,7 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Remove Blindness/Deafness (C3 Conj): Heals touched of a choice of blindness or deafness (<b>save Fortitude</b> DC 13 negates)</td>
     </tr><tr style="text-align:left">
-      <td>Remove Curse (C3 Abju): Dispels all curses from touched (<b>save Will</b> DC 13 negates)</td>
+      <td>Remove Curse (C3 Abju): Dispels all curses affecting touched (<b>save Will</b> DC 13 negates)</td>
     </tr><tr style="text-align:left">
       <td>Remove Disease (C3 Conj): Cures touched of all diseases (<b>save Fortitude</b> DC 13 negates)</td>
     </tr><tr style="text-align:left">
@@ -685,7 +685,7 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Resistance (C0 Abju): Gives touched +1 saves (<b>save Will</b> DC 10 negates) for 1 min</td>
     </tr><tr style="text-align:left">
-      <td>Restoration (C4 Conj): Dispels magical harm affecting an ability score of touched, cures all temporary ability damage, restores 1 drained ability, removes fatigue and exhaustion, removes temporary negative levels, and restores 1 drained level suffered within the past 17 days with the minimum necessary XP (<b>save Will</b> DC 14 negates)</td>
+      <td>Restoration (C4 Conj): Dispels magical harm affecting an ability score of touched, cures all temporary ability damage, restores 1 drained ability, removes fatigue or exhaustion, removes temporary negative levels, and restores 1 drained level suffered within the past 17 days with the minimum necessary XP (<b>save Will</b> DC 14 negates)</td>
     </tr><tr style="text-align:left">
       <td>Resurrection (C7 Conj): Fully restores a target willing soul, dead up to 170 years, using a piece of its corpse; the target irreversibly loses a level (level 1 targets instead irreversibly lose 2 Constitution)</td>
     </tr><tr style="text-align:left">
@@ -709,7 +709,7 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Silence (C2 Illu): R1080' Eliminates sound in a 20' radius (<b>save Will</b> DC 12 for a targeted creature negates) for 17 min</td>
     </tr><tr style="text-align:left">
-      <td>Slay Living (C5 Necr): Melee touch attack kills the target (<b>save Fortitude</b> DC 15 inflicts 3d6+17 HP)</td>
+      <td>Slay Living (C5 Necr): Melee touch attack kills the living target (<b>save Fortitude</b> DC 15 inflicts 3d6+17 HP)</td>
     </tr><tr style="text-align:left">
       <td>Soul Bind (C9 Necr): R65' Imprisons the soul from a corpse dead up to 17 rd in a black sapphire (<b>save Will</b> DC 19 negates), preventing resurrection</td>
     </tr><tr style="text-align:left">
@@ -723,7 +723,7 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Spiritual Weapon (C2 Evoc): R270' Creates a force weapon that attacks a designated foe (+12 attacks as a spell inflict 1d8+5 HP force and crit as the corresponding physical weapon) for 17 rd; can be redirected between targets as a move action; the first attack on each creature is subject to SR that ends the spell if the attack fails to overcome it, and the weapon makes 3 attacks with the normal penalties on each subsequent rd</td>
     </tr><tr style="text-align:left">
-      <td>Status (C2 Divi): Allows monitoring the condition and position of 5 touched creatures (<b>save Will</b> DC 12 negates) for 17 hr</td>
+      <td>Status (C2 Divi): Allows monitoring the condition and position of 5 touched living creatures (<b>save Will</b> DC 12 negates) for 17 hr</td>
     </tr><tr style="text-align:left">
       <td>Stone Shape (C3 Tran): Reshapes 27 cubic feet of stone</td>
     </tr><tr style="text-align:left">
@@ -777,11 +777,11 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Unholy Aura (C8 Abju): 17 creatures within 20' inflict 1d6 points of Strength damage on successful good attackers (<b>save Fortitude</b> DC 18 negates) and gain a +4 deflection bonus to Armor Class, +4 saves, SR 25 vs. good spells and casters, suppression of existing mental control or possession, and immunity to new attempts to control or possess, for 17 rd</td>
     </tr><tr style="text-align:left">
-      <td>Virtue (C0 Tran): Gives touched 1 temporary HP (<b>save Fortitude</b> DC 10 negates) for 1 min</td>
+      <td>Virtue (C0 Tran): Gives touched 1 temporary hit point (<b>save Fortitude</b> DC 10 negates) for 1 min</td>
     </tr><tr style="text-align:left">
       <td>Wall Of Stone (C5 Conj): R270' Creates a 85 square foot, 4"-thick permanent stone wall (the area can be doubled by halving the thickness) supported by existing stone; each 5' section has 60 hit points and hardness 8 (<b>save Reflex</b> DC 15 avoids entrapment)</td>
     </tr><tr style="text-align:left">
-      <td>Water Breathing (C3 Tran): Allows touched creatures to breathe underwater (<b>save Will</b> DC 13 negates), dividing 34 hr of the ability among them</td>
+      <td>Water Breathing (C3 Tran): Allows touched living creatures to breathe underwater (<b>save Will</b> DC 13 negates), dividing 34 hr of the ability among them</td>
     </tr><tr style="text-align:left">
       <td>Water Walk (C3 Tran): Allows 17 touched creatures to walk on liquid as if it were a solid surface (<b>save Will</b> DC 13 negates) for 170 min</td>
     </tr><tr style="text-align:left">

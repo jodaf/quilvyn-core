@@ -236,7 +236,7 @@ var attributes = {
   </tr><tr style="text-align:center">
     <td><b>Spells</b>:<br/>    <table id="Spells" style="width:100%">
     <tr style="text-align:left">
-      <td>Aid (Adept2 Ench): Gives touched +1 attacks, +1 saves vs. fear, and 1d8+10 temporary hit points for 16 min</td>
+      <td>Aid (Adept2 Ench): Gives the touched living creature +1 attacks, +1 saves vs. fear, and 1d8+10 temporary hit points for 16 min</td>
     </tr><tr style="text-align:left">
       <td>Animal Trance (Adept2 Ench): R65' Causes 2d6 HD of animals and magical beasts with Intelligence 1 or 2 to sit unmoving (<b>save Will</b> DC 15 for trained, dire, or magical animals negates) for concentration</td>
     </tr><tr style="text-align:left">
@@ -258,15 +258,15 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Cat's Grace (Adept2 Tran): Gives touched +4 Dexterity (<b>save Will</b> DC 14 negates) for 16 min</td>
     </tr><tr style="text-align:left">
-      <td>Cause Fear (Adept1 Necr): R65' Causes a target with up to 5 HD to become frightened and flee for 1d4 rd (<b>save Will</b> DC 13 inflicts shaken for 1 rd)</td>
+      <td>Cause Fear (Adept1 Necr): R65' Causes a living target with up to 5 HD to become frightened and flee for 1d4 rd (<b>save Will</b> DC 13 inflicts shaken for 1 rd)</td>
     </tr><tr style="text-align:left">
-      <td>Command (Adept1 Ench): R65' Causes the target to obey a command to approach, drop, fall, flee, or halt (<b>save Will</b> DC 14 negates) for 1 rd</td>
+      <td>Command (Adept1 Ench): R65' Causes the living target to obey a command to approach, drop, fall, flee, or halt (<b>save Will</b> DC 14 negates) for 1 rd</td>
     </tr><tr style="text-align:left">
       <td>Commune (Adept5 Divi): Contacts agents of None who respond to 16 yes/no questions asked within 16 rd</td>
     </tr><tr style="text-align:left">
       <td>Comprehend Languages (Adept1 Divi): Allows self to understand touched written text and words spoken in any language by touched creatures for 160 min</td>
     </tr><tr style="text-align:left">
-      <td>Contagion (Adept3 Necr): Infects touched with a random disease (<b>save Fortitude</b> DC 15 negates)</td>
+      <td>Contagion (Adept3 Necr): Infects the touched living creature with a random disease (<b>save Fortitude</b> DC 15 negates)</td>
     </tr><tr style="text-align:left">
       <td>Continual Flame (Adept3 Evoc): Causes the touched object to emit a permanent heatless torch flame</td>
     </tr><tr style="text-align:left">
@@ -326,7 +326,7 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Obscuring Mist (Adept1 Conj): Creates a 20'-radius, 20' high cylinder fog that obscures vision, giving a 20% miss chance on attacks within 5' and a 50% chance on more distant attacks, for 16 min</td>
     </tr><tr style="text-align:left">
-      <td>Polymorph (Adept4 Tran): Transforms the touched willing creature into a different creature with up to 15 HD for 16 min</td>
+      <td>Polymorph (Adept4 Tran): Transforms the touched willing living creature into a different creature with up to 15 HD for 16 min</td>
     </tr><tr style="text-align:left">
       <td>Protection From Chaos (Adept1 Abju): Wards the touched creature from attacks from chaotic creatures, mental control, and summoned creatures (<b>save Will</b> DC 13 negates): gives a +2 deflection bonus to Armor Class and +2 saves vs. chaotic creatures, suppresses mental control, prevents possession, and bars contact by nonlawful summoned creatures for 16 min</td>
     </tr><tr style="text-align:left">
@@ -338,17 +338,17 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Purify Food And Drink (Adept0 Tran): R10' Makes 16 cubic feet of food and water safe to consume (<b>save Will</b> DC 12 negates)</td>
     </tr><tr style="text-align:left">
-      <td>Raise Dead (Adept5 Conj): Restores a willing soul, dead up to 16 days, to its touched corpse; the target regains 1 hit point per HD, regains 1 point of each ability score taken to 0 before death, becomes cured of nonmagical poison and diseases, irreversibly loses a level (level 1 targets instead irreversibly lose 2 Constitution), and has a 50% chance of losing each prepared spell or unused spell slot</td>
+      <td>Raise Dead (Adept5 Conj): Restores a willing soul, dead up to 16 days, to its touched corpse; the target regains 1 hit point per HD, regains 1 point of each ability score taken to 0 before death, becomes cured of nonmagical poison and disease, irreversibly loses a level (level 1 targets instead irreversibly lose 2 Constitution), and has a 50% chance of losing each prepared spell or unused spell slot</td>
     </tr><tr style="text-align:left">
       <td>Read Magic (Adept0 Divi): Allows self to read magical writing and identify <i>Glyphs</i> and <i>Symbols</i> with a successful DC 10 + spell level Spellcraft check for 160 min</td>
     </tr><tr style="text-align:left">
-      <td>Remove Curse (Adept3 Abju): Dispels all curses from touched (<b>save Will</b> DC 15 negates)</td>
+      <td>Remove Curse (Adept3 Abju): Dispels all curses affecting touched (<b>save Will</b> DC 15 negates)</td>
     </tr><tr style="text-align:left">
       <td>Remove Disease (Adept3 Conj): Cures touched of all diseases (<b>save Fortitude</b> DC 15 negates)</td>
     </tr><tr style="text-align:left">
       <td>Resist Energy (Adept2 Abju): Gives touched resistance 30 to a choice of acid, cold, electricity, fire, or sonic (<b>save Fortitude</b> DC 14 negates) for 160 min</td>
     </tr><tr style="text-align:left">
-      <td>Restoration (Adept4 Conj): Dispels magical harm affecting an ability score of touched, cures all temporary ability damage, restores 1 drained ability, removes fatigue and exhaustion, removes temporary negative levels, and restores 1 drained level suffered within the past 16 days with the minimum necessary XP (<b>save Will</b> DC 16 negates)</td>
+      <td>Restoration (Adept4 Conj): Dispels magical harm affecting an ability score of touched, cures all temporary ability damage, restores 1 drained ability, removes fatigue or exhaustion, removes temporary negative levels, and restores 1 drained level suffered within the past 16 days with the minimum necessary XP (<b>save Will</b> DC 16 negates)</td>
     </tr><tr style="text-align:left">
       <td>Scorching Ray (Adept2 Evoc): R65' 3 ranged touch attacks in a 15' radius each inflict 4d6 HP fire</td>
     </tr><tr style="text-align:left">

@@ -2189,7 +2189,7 @@ SRD35.SPELLS = {
     'School="Conjuration (Creation) [Acid]" ' +
     'Level=S6,W6,Water7 ' +
     'Description=' +
-      '"R%{100+lvl*10}\' Creates a 20\' radius, 20\' high cylinder of fog that obscures vision, giving a 20% miss chance on attacks within 5\' and a 50% miss chance on more distant attacks, slows to 5\', and inflicts -2 attacks, -2 damage, and 2d6 HP acid per rd for %{lvl} rd"',
+      '"R%{100+lvl*10}\' Creates a 20\' radius, 20\' high cylinder of fog that obscures vision, giving a 20% miss chance on attacks within 5\' and a 50% miss chance on more distant attacks, slows movement to 5\', and inflicts -2 attacks, -2 damage, and 2d6 HP acid per rd for %{lvl} rd"',
   'Acid Splash':
     'School="Conjuration (Creation) [Acid]" ' +
     'Level=S0,W0 ' +
@@ -2198,7 +2198,7 @@ SRD35.SPELLS = {
     'School="Enchantment (Compulsion) [Mind-Affecting]" ' +
     'Level=Adept2,C2,Good2,Luck2 ' +
     'Description=' +
-      '"Gives touched +1 attacks, +1 saves vs. fear, and 1d8+%{lvl<?10} temporary hit points for %{lvl} min" ' +
+      '"Gives the touched living creature +1 attacks, +1 saves vs. fear, and 1d8+%{lvl<?10} temporary hit points for %{lvl} min" ' +
     'Liquid=Potion',
   'Air Walk':
     'School="Transmutation [Air]" ' +
@@ -2318,7 +2318,7 @@ SRD35.SPELLS = {
   'Atonement':
     'School=Abjuration ' +
     'Level=C5,D5 ' +
-    'Description="Restores alignment and holy powers to touched"',
+    'Description="Restores alignment and holy powers to the touched living creature"',
   'Augury':
     'School=Divination ' +
     'Level=C2 ' +
@@ -2349,7 +2349,7 @@ SRD35.SPELLS = {
     'School=Transmutation ' +
     'Level=D2,Plant2,R2 ' +
     'Description=' +
-      '"Gives touched a +%{(lvl+3)//3<?5} natural armor enhancement bonus to Armor Class for %{lvl*10} min" ' +
+      '"Gives the touched living creature a +%{(lvl+3)//3<?5} natural armor enhancement bonus to Armor Class for %{lvl*10} min" ' +
     'Liquid=Potion',
   "Bear's Endurance":
     'School=Transmutation ' +
@@ -2370,7 +2370,7 @@ SRD35.SPELLS = {
     'School="Enchantment (Compulsion) [Mind-Affecting]" ' +
     'Level=S8,W8 ' +
     'Description=' +
-      '"R%{25+lvl//2*5}\' Magically imprisons the target (save Will negates for targets with %{lvl//2}%{lvl/2-lvl//2==1?\' 1/2\':\'\'} HD or more; assistance from up to 6 other casters raises the threshold by 1/2 HD per assistant, or by 1/6 the assistant\'s level if they cast an appropriate <i>Dominate</i> spell) with a choice of chains imbued with <i>Antipathy</i> for %{lvl} years, sleep for %{lvl} years (-1 save DC), chains and sleep for %{lvl} months (-2 save DC), permanent confinement (-3 save DC), permanent gaseous form in a container (-4 save DC), or permanent reduction in size to 1\\" or less within a container (-4 save DC); the spell can also include triggering conditions that end it, increasing the save DC by 2"',
+      '"R%{25+lvl//2*5}\' Magically imprisons the living target (save Will negates for targets with %{lvl//2}%{lvl/2-lvl//2==1?\' 1/2\':\'\'} HD or more; assistance from up to 6 other casters raises the threshold by 1/2 HD per assistant, or by 1/6 the assistant\'s level if they cast an appropriate <i>Dominate</i> spell) with a choice of chains imbued with <i>Antipathy</i> for %{lvl} years, sleep for %{lvl} years (-1 save DC), chains and sleep for %{lvl} months (-2 save DC), permanent confinement (-3 save DC), permanent gaseous form in a container (-4 save DC), or permanent reduction in size to 1\\" or less within a container (-4 save DC); the spell can also include triggering conditions that end it, increasing the save DC by 2"',
   'Black Tentacles':
     'School="Conjuration (Creation)" ' +
     'Level=S4,W4 ' +
@@ -2411,7 +2411,7 @@ SRD35.SPELLS = {
     'School=Necromancy ' +
     'Level=B2,C3,S2,W2 ' +
     'Description=' +
-      '"R%{100+lvl*10}\' Inflicts a choice of permanent blindness or deafness (save Fortitude negates)"',
+      '"R%{100+lvl*10}\' Inflicts on a living target a choice of permanent blindness or deafness (save Fortitude negates)"',
   'Blink':
     'School=Transmutation ' +
     'Level=B3,S3,W3 ' +
@@ -2479,7 +2479,7 @@ SRD35.SPELLS = {
     'School="Necromancy [Fear,Mind-Affecting]" ' +
     'Level=Adept1,B1,Blackguard1,C1,Death1,S1,W1 ' +
     'Description=' +
-      '"R%{25+lvl//2*5}\' Causes a target with up to 5 HD to become frightened and flee for 1d4 rd (save Will inflicts shaken for 1 rd)"',
+      '"R%{25+lvl//2*5}\' Causes a living target with up to 5 HD to become frightened and flee for 1d4 rd (save Will inflicts shaken for 1 rd)"',
   'Chain Lightning':
     'School="Evocation [Electricity]" ' +
     'Level=Air6,S6,W6 ' +
@@ -2504,7 +2504,7 @@ SRD35.SPELLS = {
     'School="Enchantment (Charm) [Mind-Affecting]" ' +
     'Level=B3,S4,W4 ' +
     'Description=' +
-      '"R%{25+lvl//2*5}\' Causes the target creature to treat self as a trusted friend (save Will negates; +5 if being threatened) for %{lvl} days"',
+      '"R%{25+lvl//2*5}\' Causes the living target to treat self as a trusted friend (save Will negates; +5 if being threatened) for %{lvl} days"',
   'Mass Charm Monster':
     'School="Enchantment (Charm) [Mind-Affecting]" ' +
     'Level=B6,S8,W8 ' +
@@ -2570,7 +2570,7 @@ SRD35.SPELLS = {
     'School="Enchantment (Compulsion) [Language-Dependent,Mind-Affecting]" ' +
     'Level=Adept1,C1 ' +
     'Description=' +
-      '"R%{25+lvl//2*5}\' Causes the target to obey a command to approach, drop, fall, flee, or halt (save Will negates) for 1 rd"',
+      '"R%{25+lvl//2*5}\' Causes the living target to obey a command to approach, drop, fall, flee, or halt (save Will negates) for 1 rd"',
   'Greater Command':
     'School="Enchantment (Compulsion) [Language-Dependent,Mind-Affecting]" ' +
     'Level=C5 ' +
@@ -2614,7 +2614,7 @@ SRD35.SPELLS = {
     'School="Enchantment (Compulsion) [Mind-Affecting]" ' +
     'Level=B1 ' +
     'Description=' +
-      '"R%{100+lvl*10}\' Causes the target to randomly: 10% attack the caster; 10% act normally; 30% babble; 20% flee; 30% attack the nearest creature, (save Will negates) for 1 rd"',
+      '"R%{100+lvl*10}\' Causes the living target to randomly: 10% attack the caster; 10% act normally; 30% babble; 20% flee; 30% attack the nearest creature, (save Will negates) for 1 rd"',
   'Consecrate':
     'School="Evocation [Good]" ' +
     'Level=C2 ' +
@@ -2629,7 +2629,7 @@ SRD35.SPELLS = {
     'School="Necromancy [Evil]" ' +
     'Level=Adept3,Blackguard3,C3,D3,Destruction3,S4,W4 ' +
     'Description=' +
-      '"Infects touched with a random disease (save Fortitude negates)"',
+      '"Infects the touched living creature with a random disease (save Fortitude negates)"',
   'Contingency':
     'School=Evocation ' +
     'Level=S6,W6 ' +
@@ -2796,12 +2796,12 @@ SRD35.SPELLS = {
     'School="Necromancy [Death,Evil]" ' +
     'Level=Blackguard2,C2,Death2 ' +
     'Description=' +
-      '"Touched creature with negative hit points dies (save Will negates), giving self 1d8 temporary hit points, +2 Strength, and +1 caster level for 10 min per target HD"',
+      '"Kills the touched living creature that has negative hit points (save Will negates), giving self 1d8 temporary hit points, +2 Strength, and +1 caster level for 10 min per target HD"',
   'Death Ward':
     'School=Necromancy ' +
     'Level=C4,D5,Death4,P4 ' +
     'Description=' +
-      '"Gives touched immunity to death spells, death effects, energy drain, and negative energy effects (save Will negates) for %{lvl} min"',
+      '"Gives the touched living creature immunity to death spells, death effects, energy drain, and negative energy effects (save Will negates) for %{lvl} min"',
   'Deathwatch':
     'School="Necromancy [Evil]" ' +
     'Level=C1 ' +
@@ -3032,11 +3032,11 @@ SRD35.SPELLS = {
     'School="Necromancy [Fear,Mind-Affecting]" ' +
     'Level=Blackguard1,C1 ' +
     'Description=' +
-      '"R%{100+lvl*10}\' Makes the target shaken (save Will negates), inflicting -2 attacks, damage, saves, and checks, for %{lvl} min"',
+      '"R%{100+lvl*10}\' Makes the living target shaken (save Will negates), inflicting -2 attacks, damage, saves, and checks, for %{lvl} min"',
   'Dream':
     'School="Illusion (Phantasm) [Mind-Affecting]" ' +
     'Level=B5,S5,W5 ' +
-    'Description="Allows touched to send a message to a sleeping target"',
+    'Description="Allows the touched living creature to send a message to a sleeping target"',
 
   "Eagle's Splendor":
     'School=Transmutation ' +
@@ -3127,7 +3127,7 @@ SRD35.SPELLS = {
     'School="Necromancy [Evil]" ' +
     'Level=B6,S6,W6 ' +
     'Description=' +
-      '"Inflicts on 1 target per rd for %{lvl//3} rd a set of effects (save Fortitude negates): sickened for %{lvl*10} min; panicked for 1d4 rd and shaken for %{lvl*10} min on creatures with up to 9 HD; comatose for %{lvl*10} min on creatures with up to 4 HD"',
+      '"Inflicts on 1 living target per rd for %{lvl//3} rd a set of effects (save Fortitude negates): sickened for %{lvl*10} min; panicked for 1d4 rd and shaken for %{lvl*10} min on creatures with up to 9 HD; comatose for %{lvl*10} min on creatures with up to 4 HD"',
 
   'Fabricate':
     'School=Transmutation ' +
@@ -3168,7 +3168,7 @@ SRD35.SPELLS = {
     'School=Divination ' +
     'Level=B6,C6,D6,Knowledge6,Travel6 ' +
     'Description=' +
-      '"Reveals to the touched creature the most direct route to a specified location, as well how to bypass any traps that would slow progress, (save Will negates) for %{lvl*10} min"',
+      '"Reveals to the touched creature the most direct route to a specified location, as well as how to bypass any traps that would slow progress, (save Will negates) for %{lvl*10} min"',
   'Find Traps':
     'School=Divination ' +
     'Level=C2 ' +
@@ -3313,12 +3313,12 @@ SRD35.SPELLS = {
     'School="Enchantment (Compulsion) [Language-Dependent,Mind-Affecting]"  ' +
     'Level=B6,C6,S6,W6 ' +
     'Description=' +
-      '"R%{25+lvl//2*5}\' Compels the target to complete a specified task within %{lvl} days, suffering 3d6 HP and sickened (save Fortitude HP only) for each 24 hr spent without obeying; the sickness ends 24 hr after resuming the task"',
+      '"R%{25+lvl//2*5}\' Compels the living target to complete a specified task within %{lvl} days, suffering 3d6 HP and sickened (save Fortitude HP only) for each 24 hr spent without obeying; the sickness ends 24 hr after resuming the task"',
   'Lesser Geas':
     'School="Enchantment (Compulsion) [Language-Dependent,Mind-Affecting]"  ' +
     'Level=B3,S4,W4 ' +
     'Description=' +
-      '"R%{25+lvl//2*5}\' Compels a target with up to 7 HD to complete a specified task (save Will negates) within %{lvl} days, suffering -2 to each ability score (-8 maximum, and no score can drop below 1) for each 24 hr spent without obeying; this affliction ends 24 hr after resuming the task"',
+      '"R%{25+lvl//2*5}\' Compels a living target with up to 7 HD to complete a specified task (save Will negates) within %{lvl} days, suffering -2 to each ability score (-8 maximum, and no score can drop below 1) for each 24 hr spent without obeying; this affliction ends 24 hr after resuming the task"',
   'Gentle Repose':
     'School=Necromancy ' +
     'Level=C2,S3,W3 ' +
@@ -3333,7 +3333,7 @@ SRD35.SPELLS = {
     'School=Necromancy ' +
     'Level=S2,W2 ' +
     'Description=' +
-      '"Melee touch inflicts paralyzed and a stench (save Fortitude negates) that sickens creatures other than self in a 10\' radius (save Fortitude negates) for 1d6+2 rd"',
+      '"Melee touch paralyzes a living humanoid and causes it to emit a stench (save Fortitude negates) that sickens creatures other than self in a 10\' radius (save Fortitude negates) for 1d6+2 rd"',
   'Giant Vermin':
     'School=Transmutation ' +
     'Level=C4,D4 ' +
@@ -3373,7 +3373,7 @@ SRD35.SPELLS = {
     'School="Enchantment (Compulsion) [Mind-Affecting]" ' +
     'Level=B3 ' +
     'Description=' +
-      '"R%{100+lvl*10}\' Gives %{lvl} targets in a 15\' radius +2 attacks, weapon damage, saves, and checks (save Will negates) for %{lvl} min" ' +
+      '"R%{100+lvl*10}\' Gives %{lvl} living targets in a 15\' radius +2 attacks, weapon damage, saves, and checks (save Will negates) for %{lvl} min" ' +
     'Liquid=Potion',
   'Goodberry':
     'School=Transmutation ' +
@@ -3461,7 +3461,7 @@ SRD35.SPELLS = {
     'School="Conjuration [Creation]" ' +
     'Level=B6,C6 ' +
     'Description=' +
-      '"R%{25+lvl//2*5}\' Creates food for %{lvl} creatures that cures sickness and disease and gives 1d8+%{lvl//2<?10} temporary hit points, +1 attacks and Will saves, and immunity to poison and fear for 12 hr"',
+      '"R%{25+lvl//2*5}\' Creates food for %{lvl} creatures that cures sickness and disease and gives 1d8+%{lvl//2<?10} temporary hit points, +1 attacks and Will saves, and immunity to poison and fear, for 12 hr"',
   'Heroism':
     'School="Enchantment (Compulsion) [Mind-Affecting]" ' +
     'Level=B2,S3,W3 ' +
@@ -3499,7 +3499,7 @@ SRD35.SPELLS = {
     'School="Enchantment (Compulsion) [Mind-Affecting]" ' +
     'Level=B4,Law6,S5,W5 ' +
     'Description=' +
-      '"R%{100+lvl*10}\' Paralyzes the target creature (save Will negates; additional saves each rd end) for %{lvl} rd"',
+      '"R%{100+lvl*10}\' Paralyzes the living target (save Will negates; additional saves each rd end) for %{lvl} rd"',
   'Mass Hold Monster':
     'School="Enchantment (Compulsion) [Mind-Affecting]" ' +
     'Level=S9,W9 ' +
@@ -3524,7 +3524,7 @@ SRD35.SPELLS = {
     'School="Abjuration [Good]" ' +
     'Level=C8,Good8 ' +
     'Description=' +
-      '"%{lvl} creatures within 20\' blind successful evil attackers (save Fortitude negates) and gain a +4 deflection bonus to Armor Class, +4 saves, SR 25 vs. evil spells and casters, suppression of existing mental control or possession, and immunity to new attempts to control or possess, for %{lvl} rd"',
+      '"%{lvl} creatures within 20\' blind successful evil attackers (save Fortitude negates) and gain a +4 deflection bonus to Armor Class, +4 saves, SR 25 vs. evil spells and casters, suppression of existing mental control and possession, and immunity to new attempts to control or possess, for %{lvl} rd"',
   'Holy Smite':
     'School="Evocation [Good]" ' +
     'Level=Good4 ' +
@@ -3534,12 +3534,12 @@ SRD35.SPELLS = {
     'School="Evocation [Good]" ' +
     'Level=P4 ' +
     'Description=' +
-      '"Touched weapon gains +5 attacks and damage and an additional +2d6 HP vs. evil foes, gives a +2 deflection bonus to Armor Class, +2 saves vs. evil creatures, suppresses mental control and possession and negates new attempts to control or possess, and bars contact by summoned evil creatures for %{lvl} rd"',
+      '"Touched weapon gains +5 attacks and damage and an additional +2d6 HP vs. evil foes, gives a +2 deflection bonus to Armor Class, +2 saves vs. evil creatures, suppresses mental control and possession and negates new attempts to control or possess, and bars contact by summoned evil creatures, for %{lvl} rd"',
   'Holy Word':
     'School="Evocation [Good,Sonic]" ' +
     'Level=C7,Good7 ' +
     'Description=' +
-      '"Inflicts on nongood creatures within 40\' a set of effects: banishment for 24 hr on extraplanar creatures (save Will -4 negates); killed or destroyed on creatures with up to %{lvl-10} HD; paralyzed for 1d10 min on creatures with up to %{lvl-5} HD; blinded for 2d4 rd on creatures with up to %{lvl-1} HD; deafened for 1d4 rd on creatures with up to %{lvl} HD"',
+      '"Inflicts on nongood creatures within 40\' a set of effects: banishment for 24 hr (save Will -4 negates) on extraplanar creatures; killed or destroyed on creatures with up to %{lvl-10} HD; paralyzed for 1d10 min on creatures with up to %{lvl-5} HD; blinded for 2d4 rd on creatures with up to %{lvl-1} HD; deafened for 1d4 rd on creatures with up to %{lvl} HD"',
   'Horrid Wilting':
     'School=Necromancy ' +
     'Level=S8,W8,Water8 ' +
@@ -3585,7 +3585,7 @@ SRD35.SPELLS = {
     'School=Evocation ' +
     'Level=C9,Destruction9 ' +
     'Description=' +
-      '"R%{25+lvl//2*5}\' Slays 1 target per rd (save Fortitude negates) for concentration up to 4 rd"',
+      '"R%{25+lvl//2*5}\' Slays 1 corporeal target per rd (save Fortitude negates) for concentration up to 4 rd"',
   'Imprisonment':
     'School=Abjuration ' +
     'Level=S9,W9 ' +
@@ -3644,7 +3644,7 @@ SRD35.SPELLS = {
     'School="Enchantment (Compulsion) [Mind-Affecting]" ' +
     'Level=S7,W7 ' +
     'Description=' +
-      '"R%{100+lvl*10}\' Permanently causes the target to randomly: 10% attack the caster; 10% act normally; 30% babble; 20% flee; 30% attack the nearest creature (save Will negates)"',
+      '"R%{100+lvl*10}\' Permanently causes the living target to randomly: 10% attack the caster; 10% act normally; 30% babble; 20% flee; 30% attack the nearest creature (save Will negates)"',
   'Insect Plague':
     'School="Conjuration (Summoning)" ' +
     'Level=C5,D5 ' +
@@ -3689,7 +3689,7 @@ SRD35.SPELLS = {
     'School=Transmutation ' +
     'Level=Earth8,S8,W8 ' +
     'Description=' +
-      '"Transforms self into living iron for %{lvl} min, giving DR 15/adamantine, immunity to critical hits, electricity, stunning, and physiology and respiration effects, half damage from acid and fire, +6 Strength, unarmed attacks that inflict 1d%{size==\'Small\'?4:6} HP, -6 Dexterity, half Speed, 50% arcane spell failure, an -8 armor skill check penalty, 10x weight, inability to use potions or wind instruments, and vulnerability to special attacks that affect iron golems"',
+      '"Transforms self into living iron for %{lvl} min, giving DR 15/adamantine, immunity to critical hits, electricity, stunning, and physiology and respiration effects, half damage from acid and fire, +6 Strength, unarmed attacks that inflict 1d%{size==\'Small\'?4:6} HP, -6 Dexterity, half Speed, 50% arcane spell failure, a -8 armor skill check penalty, 10x weight, inability to use potions or wind instruments, and vulnerability to special attacks that affect iron golems"',
   'Ironwood':
     'School=Transmutation ' +
     'Level=D6 ' +
@@ -3699,7 +3699,7 @@ SRD35.SPELLS = {
     'School="Enchantment (Compulsion) [Mind-Affecting]" ' +
     'Level=B6,S8,W8 ' +
     'Description=' +
-      '"Causes touched to dance in place, suffering -4 Armor Class, loss of shield bonus to Armor Class, and -10 Reflex saves, for 1d4+1 rd"',
+      '"Causes the touched living creature to dance in place, suffering -4 Armor Class, loss of shield bonus to Armor Class, and -10 Reflex saves, for 1d4+1 rd"',
 
   'Jump':
     'School=Transmutation ' +
@@ -3825,37 +3825,37 @@ SRD35.SPELLS = {
     'School="Abjuration [Lawful]" ' +
     'Level=C3,Law3,P3,S3,W3 ' +
     'Description=' +
-      '"Either creates a 10\' emanation from the touched creature that suppresses mental control, prevents possession, gives a +2 deflection bonus to Armor Class and +2 saves vs. chaotic creatures (save Will negates), and bars contact and entry by nonlawful summoned creatures (SR negates) for %{lvl*10} min or traps a nonlawful summoned creature (SR negates; additional tests each day end) for %{lvl*24} hr" ' +
+      '"Either creates a 10\' emanation from the touched creature that suppresses mental control, prevents possession, gives a +2 deflection bonus to Armor Class and +2 saves vs. chaotic creatures (save Will negates), and bars contact and entry by nonlawful summoned creatures (SR negates) for %{lvl*10} min, or traps a nonlawful summoned creature (SR negates; additional tests each day end) for %{lvl*24} hr" ' +
     'Liquid=Potion',
   'Magic Circle Against Evil':
     'School="Abjuration [Good]" ' +
     'Level=C3,Good3,P3,S3,W3 ' +
     'Description=' +
-      '"Either creates a 10\' emanation from the touched creature that suppresses mental control, prevents possession, gives a +2 deflection bonus to Armor Class and +2 saves vs. evil creatures (save Will negates), and bars contact and entry by nongood summoned creatures (SR negates) for %{lvl*10} min or traps a nongood summoned creature (SR negates; additional tests each day end) for %{lvl*24} hr" ' +
+      '"Either creates a 10\' emanation from the touched creature that suppresses mental control, prevents possession, gives a +2 deflection bonus to Armor Class and +2 saves vs. evil creatures (save Will negates), and bars contact and entry by nongood summoned creatures (SR negates) for %{lvl*10} min, or traps a nongood summoned creature (SR negates; additional tests each day end) for %{lvl*24} hr" ' +
     'Liquid=Potion',
   'Magic Circle Against Good':
     'School="Abjuration [Evil]" ' +
     'Level=Assassin3,C3,Evil3,S3,W3 ' +
     'Description=' +
-      '"Either creates a 10\' emanation from the touched creature that suppresses mental control, prevents possession, gives a +2 deflection bonus to Armor Class and +2 saves vs. good creatures (save Will negates), and bars contact and entry by nonevil summoned creatures (SR negates) for %{lvl*10} min or traps a nonevil summoned creature (SR negates; additional tests each day end) for %{lvl*24} hr" ' +
+      '"Either creates a 10\' emanation from the touched creature that suppresses mental control, prevents possession, gives a +2 deflection bonus to Armor Class and +2 saves vs. good creatures (save Will negates), and bars contact and entry by nonevil summoned creatures (SR negates) for %{lvl*10} min, or traps a nonevil summoned creature (SR negates; additional tests each day end) for %{lvl*24} hr" ' +
     'Liquid=Potion',
   'Magic Circle Against Law':
     'School="Abjuration [Chaotic]" ' +
     'Level=C3,Chaos3,S3,W3 ' +
     'Description=' +
-      '"Either creates a 10\' emanation from the touched creature that suppresses mental control, prevents possession, gives a +2 deflection bonus to Armor Class and +2 saves vs. lawful creatures (save Will negates), and bars contact and entry by nonchaotic summoned creatures (SR negates) for %{lvl*10} min or traps a nonchaotic summoned creature (SR negates; additional tests each day end) for %{lvl*24} hr" ' +
+      '"Either creates a 10\' emanation from the touched creature that suppresses mental control, prevents possession, gives a +2 deflection bonus to Armor Class and +2 saves vs. lawful creatures (save Will negates), and bars contact and entry by nonchaotic summoned creatures (SR negates) for %{lvl*10} min, or traps a nonchaotic summoned creature (SR negates; additional tests each day end) for %{lvl*24} hr" ' +
     'Liquid=Potion',
   'Magic Fang':
     'School=Transmutation ' +
     'Level=D1,R1 ' +
     'Description=' +
-      '"Gives touched +1 attacks and damage when using a specified natural weapon (save Will negates) for %{lvl} min" ' +
+      '"Gives the touched living creature +1 attacks and damage when using a specified natural weapon (save Will negates) for %{lvl} min" ' +
     'Liquid=Potion',
   'Greater Magic Fang':
     'School=Transmutation ' +
     'Level=D3,R3 ' +
     'Description=' +
-      '"R%{25+lvl//2*5}\' Gives the target +%{lvl//4<?4} attacks and damage when using a specified natural weapon, or +1 attacks and damage when using any natural weapon, (save Will negates) for %{lvl} hr" ' +
+      '"R%{25+lvl//2*5}\' Gives the living target +%{lvl//4<?4} attacks and damage when using a specified natural weapon, or +1 attacks and damage when using any natural weapon, (save Will negates) for %{lvl} hr" ' +
     'Liquid=Potion',
   'Magic Jar':
     'School=Necromancy ' +
@@ -3996,7 +3996,7 @@ SRD35.SPELLS = {
     'School="Enchantment (Compulsion) [Mind-Affecting]" ' +
     'Level=Assassin4,B4 ' +
     'Description=' +
-      '"R%{25+lvl//2*5}\' Erases, enhances, or changes 5 min of the target\'s memory (save Will negates)"',
+      '"R%{25+lvl//2*5}\' Erases, enhances, or changes 5 min of the living target\'s memory (save Will negates)"',
   'Moment Of Prescience':
     'School=Divination ' +
     'Level=Luck8,S8,W8 ' +
@@ -4022,7 +4022,7 @@ SRD35.SPELLS = {
     'School="Illusion (Phantasm) [Mind-Affecting,Evil]" ' +
     'Level=B5,S5,W5 ' +
     'Description=' +
-      '"Inflicts on a specified sleeping target 1d10 HP, fatigue, and an inability to regain arcane spells for 24 hr (save Will negates, modified from +10 to -10 depending on familiarity and connection with the target)"',
+      '"Inflicts on a specified sleeping living target 1d10 HP, fatigue, and an inability to regain arcane spells for 24 hr (save Will negates, modified from +10 to -10 depending on familiarity and connection with the target)"',
   'Nondetection':
     'School=Abjuration ' +
     'Level=Assassin3,R4,Trickery3,S3,W3 ' +
@@ -4095,7 +4095,7 @@ SRD35.SPELLS = {
     'School="Illusion (Phantasm) [Fear,Mind-Affecting]" ' +
     'Level=S4,W4 ' +
     'Description=' +
-      '"R%{100+lvl*10}\' Uses the fears of the target to create a creature (save Will upon interaction disbelieves) whose touch kills the target (save Fortitude inflicts 3d6 HP)"',
+      '"R%{100+lvl*10}\' Uses the fears of the living target to create a creature (save Will upon interaction disbelieves) whose touch kills the target (save Fortitude inflicts 3d6 HP)"',
   'Phantom Steed':
     'School="Conjuration (Creation)" ' +
     'Level=B3,S3,W3 ' +
@@ -4154,7 +4154,7 @@ SRD35.SPELLS = {
     'School=Necromancy ' +
     'Level=Assassin4,Blackguard4,C4,D3 ' +
     'Description=' +
-      '"Touched suffers 1d10 points of temporary Constitution damage immediately and again after 1 min (save Fortitude DC %{10+casterLevel//2+wisdomModifier} negates each)"',
+      '"Touched living creature suffers 1d10 points of temporary Constitution damage immediately and again after 1 min (save Fortitude DC %{10+casterLevel//2+wisdomModifier} negates each)"',
   'Polar Ray':
     'School="Evocation [Cold]" ' +
     'Level=S8,W8 ' +
@@ -4164,7 +4164,7 @@ SRD35.SPELLS = {
     'School=Transmutation ' +
     'Level=Adept4,S4,W4 ' +
     'Description=' +
-      '"Transforms the touched willing creature into a different creature with up to %{lvl<?15} HD for %{lvl} min"',
+      '"Transforms the touched willing living creature into a different creature with up to %{lvl<?15} HD for %{lvl} min"',
   'Polymorph Any Object':
     'School=Transmutation ' +
     'Level=Trickery8,S8,W8 ' +
@@ -4178,7 +4178,8 @@ SRD35.SPELLS = {
   'Power Word Kill':
     'School="Enchantment (Compulsion) [Death,Mind-Affecting]" ' +
     'Level=War9,S9,W9 ' +
-    'Description="R%{25+lvl//2*5}\' Slays a target with up to 100 hit points"',
+    'Description=' +
+      '"R%{25+lvl//2*5}\' Slays a living target with up to 100 hit points"',
   'Power Word Stun':
     'School="Enchantment (Compulsion) [Mind-Affecting]" ' +
     'Level=S8,W8,War8 ' +
@@ -4197,7 +4198,7 @@ SRD35.SPELLS = {
     'School=Abjuration ' +
     'Level=Protection9,Sun9,S9,W9 ' +
     'Description=' +
-      '"Creates a 10\' sphere lasting %{lvl*10} min that blinds for 2d4x10 min creatures with up to 7 HD who look at it from within 20\', blocks magical and nonmagical ranged attacks, poisons, gasses, petrification, breath weapons, divination, mental attacks, spells, objects, and effects, and inflicts on creatures other than self who pass through all of these effects: 20 HP fire (save Reflex half); 40 HP acid (save Reflex half); 80 HP electricity (save Reflex half); slain by poison (save Fortitude inflicts 1d6 points of Constitution damage); turned to stone (save Fortitude negates); insanity (save Will negates); sent to another plane (save Will negates)"',
+      '"Creates a 10\' radius sphere lasting %{lvl*10} min that blinds for 2d4x10 min creatures with up to 7 HD who look at it from within 20\', blocks magical and nonmagical ranged attacks, poisons, gasses, petrification, breath weapons, divination, mental attacks, spells, objects, and effects, and inflicts on creatures other than self who pass through all of these effects: 20 HP fire (save Reflex half); 40 HP acid (save Reflex half); 80 HP electricity (save Reflex half); slain by poison (save Fortitude inflicts 1d6 points of Constitution damage); turned to stone (save Fortitude negates); insanity (save Will negates); sent to another plane (save Will negates)"',
   'Prismatic Spray':
     'School=Evocation ' +
     'Level=S7,W7 ' +
@@ -4273,7 +4274,7 @@ SRD35.SPELLS = {
     'School=Divination ' +
     'Level=S8,W8 ' +
     'Description=' +
-      '"Creates 1d4+%{lvl} floating eyes (Armor Class 18, 1 hit point, +16 Hide, +%{lvl<?25} Spot, Fly 30\') with True Seeing that scout up to 1 mile and return to show observations within %{lvl} hr"',
+      '"Creates 1d4+%{lvl} floating eyes (Armor Class 18, 1 hit point, +16 Hide, +%{lvl<?25} Spot, 30\' fly Speed) with 120\' True Seeing that scout up to 1 mile and return to show observations within %{lvl} hr"',
   'Purify Food And Drink':
     'School=Transmutation ' +
     'Level=Adept0,C0,D0 ' +
@@ -4295,7 +4296,7 @@ SRD35.SPELLS = {
     'School="Enchantment (Compulsion) [Mind-Affecting]" ' +
     'Level=B2,S3,W3 ' +
     'Description=' +
-      '"R%{100+lvl*10}\' Gives %{lvl>6?lvl//3+\\" willing targets in a 15\' radius\\":\'the willing target\'} +2 Strength, +2 Constitution, +1 Will, and -2 Armor Class for concentration + %{lvl} rd" ' +
+      '"R%{100+lvl*10}\' Gives %{lvl>6?lvl//3+\\" willing living targets in a 15\' radius\\":\'the willing target\'} +2 Strength, +2 Constitution, +1 Will, and -2 Armor Class for concentration + %{lvl} rd" ' +
     'Liquid=Potion',
   'Rainbow Pattern':
     'School="Illusion (Pattern) [Mind-Affecting]" ' +
@@ -4306,7 +4307,7 @@ SRD35.SPELLS = {
     'School="Conjuration (Healing)" ' +
     'Level=Adept5,C5 ' +
     'Description=' +
-      '"Restores a willing soul, dead up to %{lvl} days, to its touched corpse; the target regains 1 hit point per HD, regains 1 point of each ability score taken to 0 before death, becomes cured of nonmagical poison and diseases, irreversibly loses a level (level 1 targets instead irreversibly lose 2 Constitution), and has a 50% chance of losing each prepared spell or unused spell slot"',
+      '"Restores a willing soul, dead up to %{lvl} days, to its touched corpse; the target regains 1 hit point per HD, regains 1 point of each ability score taken to 0 before death, becomes cured of nonmagical poison and disease, irreversibly loses a level (level 1 targets instead irreversibly lose 2 Constitution), and has a 50% chance of losing each prepared spell or unused spell slot"',
   'Ray Of Enfeeblement':
     'School=Necromancy ' +
     'Level=S1,W1 ' +
@@ -4365,7 +4366,7 @@ SRD35.SPELLS = {
   'Remove Curse':
     'School=Abjuration ' +
     'Level=Adept3,B3,C3,P3,S4,W4 ' +
-    'Description="Dispels all curses from touched (save Will negates)" ' +
+    'Description="Dispels all curses affecting touched (save Will negates)" ' +
     'Liquid=Potion',
   'Remove Disease':
     'School="Conjuration (Healing)" ' +
@@ -4422,12 +4423,12 @@ SRD35.SPELLS = {
     'School="Conjuration (Healing)" ' +
     'Level=Adept4,C4,P4 ' +
     'Description=' +
-      '"Dispels magical harm affecting an ability score of touched, cures all temporary ability damage, restores 1 drained ability, removes fatigue and exhaustion, removes temporary negative levels, and restores 1 drained level suffered within the past %{lvl} days with the minimum necessary XP (save Will negates)"',
+      '"Dispels magical harm affecting an ability score of touched, cures all temporary ability damage, restores 1 drained ability, removes fatigue or exhaustion, removes temporary negative levels, and restores 1 drained level suffered within the past %{lvl} days with the minimum necessary XP (save Will negates)"',
   'Greater Restoration':
     'School="Conjuration (Healing)" ' +
     'Level=C7 ' +
     'Description=' +
-      '"Dispels magical harm affecting the ability scores of touched, cures all temporary ability damage, restores all drained abilities, removes fatigue and exhaustion, removes temporary negative levels, restores all levels drained within the past %{lvl} weeks, and removes insanity, confusion, and similar mental effects (save Will negates)"',
+      '"Dispels magical harm affecting the ability scores of touched, cures all temporary ability damage, restores all drained abilities, removes fatigue or exhaustion, removes temporary negative levels, restores all levels drained within the past %{lvl} weeks, and removes insanity, confusion, and similar mental effects (save Will negates)"',
   'Lesser Restoration':
     'School="Conjuration (Healing)" ' +
     'Level=C2,D2,P1 ' +
@@ -4470,7 +4471,7 @@ SRD35.SPELLS = {
     'School="Necromancy [Fear,Mind-Affecting]" ' +
     'Level=B2,S2,W2 ' +
     'Description=' +
-      '"R%{100+lvl*10}\' Causes %{lvl>5?lvl//3+\\" targets in a 15\' radius\\":\'a target\'} with up to 6 HD to become frightened and flee for %{lvl} rd (save Will inflicts shaken for 1 rd)"',
+      '"R%{100+lvl*10}\' Causes %{lvl>5?lvl//3+\\" living targets in a 15\' radius\\":\'a target\'} with up to 6 HD to become frightened and flee for %{lvl} rd (save Will inflicts shaken for 1 rd)"',
   'Scintillating Pattern':
     'School="Illusion (Pattern) [Mind-Affecting]" ' +
     'Level=S8,W8 ' +
@@ -4657,7 +4658,7 @@ SRD35.SPELLS = {
     'School="Necromancy [Death]" ' +
     'Level=C5,Death5 ' +
     'Description=' +
-      '"Melee touch attack kills the target (save Fortitude inflicts 3d6+%{lvl} HP)"',
+      '"Melee touch attack kills the living target (save Fortitude inflicts 3d6+%{lvl} HP)"',
   'Sleep':
     'School="Enchantment (Compulsion) [Mind-Affecting]" ' +
     'Level=Adept1,Assassin1,B1,S1,W1 ' +
@@ -4750,7 +4751,7 @@ SRD35.SPELLS = {
     'School=Transmutation ' +
     'Level=Assassin2,D2,S2,W2 ' +
     'Description=' +
-      '"Gives touched a 20\' climb Speed and the ability to climb walls and ceilings (save Will negates) for %{lvl*10} min; the target also retains its Dexterity bonus to Armor Class while climbing" ' +
+      '"Gives touched a 20\' climb Speed and the ability to climb walls and ceilings, (save Will negates) for %{lvl*10} min; the target also retains its Dexterity bonus to Armor Class while climbing" ' +
     'Liquid=Potion',
   'Spike Growth':
     'School=Transmutation ' +
@@ -4776,7 +4777,7 @@ SRD35.SPELLS = {
     'School=Divination ' +
     'Level=C2 ' +
     'Description=' +
-      '"Allows monitoring the condition and position of %{lvl>5?lvl//3+\' touched creatures\':\'a touched creature\'} (save Will negates) for %{lvl} hr"',
+      '"Allows monitoring the condition and position of %{lvl>5?lvl//3+\' touched living creatures\':\'a touched living creature\'} (save Will negates) for %{lvl} hr"',
   'Stinking Cloud':
     'School="Conjuration (Creation)" ' +
     'Level=S3,W3 ' +
@@ -4809,7 +4810,7 @@ SRD35.SPELLS = {
     'School="Enchantment (Compulsion) [Language-Dependent,Mind-Affecting]" ' +
     'Level=B2,S3,W3 ' +
     'Description=' +
-      '"R%{25+lvl//2*5}\' Causes the target to follow a reasonable suggestion (save Will negates) for up to %{lvl} hr"',
+      '"R%{25+lvl//2*5}\' Causes the living target to follow a reasonable suggestion (save Will negates) for up to %{lvl} hr"',
   'Mass Suggestion':
     'School="Enchantment (Compulsion) [Language-Dependent,Mind-Affecting]" ' +
     'Level=B5,S6,W6 ' +
@@ -5042,7 +5043,7 @@ SRD35.SPELLS = {
     'School="Enchantment (Compulsion) [Mind-Affecting]" ' +
     'Level=S2,W2 ' +
     'Description=' +
-      '"Melee touch inflicts 1d6 points of Intelligence, Wisdom, and Charisma damage for %{lvl*10} min"',
+      '"Melee touch inflicts on the living target 1d6 points of Intelligence, Wisdom, and Charisma damage for %{lvl*10} min"',
   'Transformation':
     'School=Transmutation ' +
     'Level=S6,W6 ' +
@@ -5134,7 +5135,7 @@ SRD35.SPELLS = {
     'School=Necromancy ' +
     'Level=S3,W3 ' +
     'Description=' +
-      '"Melee touch inflicts %{lvl//2<?10}d6 HP and gives self the same number of temporary hit points for 1 hr"',
+      '"Melee touch inflicts %{lvl//2<?10}d6 HP on the living target and gives self the same number of temporary hit points for 1 hr"',
   'Veil':
     'School="Illusion (Glamer)" ' +
     'Level=B6,S6,W6 ' +
@@ -5149,7 +5150,7 @@ SRD35.SPELLS = {
     'School=Transmutation ' +
     'Level=C0,D0,P1 ' +
     'Description=' +
-      '"Gives touched 1 temporary HP (save Fortitude negates) for 1 min"',
+      '"Gives touched 1 temporary hit point (save Fortitude negates) for 1 min"',
   'Vision':
     'School=Divination ' +
     'Level=S7,W7 ' +
@@ -5160,7 +5161,7 @@ SRD35.SPELLS = {
     'School="Necromancy [Death,Sonic]" ' +
     'Level=Death9,S9,W9 ' +
     'Description=' +
-      '"R%{25+lvl//2*5}\' Slays %{lvl} creatures in a 40\' radius (save Fortitude negates)"',
+      '"R%{25+lvl//2*5}\' Slays %{lvl} living creatures in a 40\' radius (save Fortitude negates)"',
   'Wall Of Fire':
     'School="Evocation [Fire]" ' +
     'Level=Adept4,D5,Fire4,S4,W4 ' +
@@ -5200,7 +5201,7 @@ SRD35.SPELLS = {
     'School=Transmutation ' +
     'Level=C3,D3,S3,W3,Water3 ' +
     'Description=' +
-      '"Allows touched creatures to breathe underwater (save Will negates), dividing %{lvl*2} hr of the ability among them" ' +
+      '"Allows touched living creatures to breathe underwater (save Will negates), dividing %{lvl*2} hr of the ability among them" ' +
     'Liquid=Potion',
   'Water Walk':
     'School="Transmutation [Water]" ' +

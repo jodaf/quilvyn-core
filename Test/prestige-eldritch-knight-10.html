@@ -265,7 +265,7 @@ var attributes = {
   </tr><tr style="text-align:center">
     <td><b>Spells</b>:<br/>    <table id="Spells" style="width:100%">
     <tr style="text-align:left">
-      <td>Acid Fog (S6 Conj): R250' Creates a 20' radius, 20' high cylinder of fog that obscures vision, giving a 20% miss chance on attacks within 5' and a 50% miss chance on more distant attacks, slows to 5', and inflicts -2 attacks, -2 damage, and 2d6 HP acid per rd for 15 rd</td>
+      <td>Acid Fog (S6 Conj): R250' Creates a 20' radius, 20' high cylinder of fog that obscures vision, giving a 20% miss chance on attacks within 5' and a 50% miss chance on more distant attacks, slows movement to 5', and inflicts -2 attacks, -2 damage, and 2d6 HP acid per rd for 15 rd</td>
     </tr><tr style="text-align:left">
       <td>Alarm (S1 Abju): R60' Protects a 20' radius for 30 hr, causing entry by a Tiny or larger creature to trigger (password negates) a choice of an audible alarm that can be heard within 60' or a mental alarm heard within 1 mile only by self</td>
     </tr><tr style="text-align:left">
@@ -287,7 +287,7 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Disrupt Undead (S0 Necr): R60' Ranged touch attack on an undead target inflicts 1d6 HP positive energy</td>
     </tr><tr style="text-align:left">
-      <td>Dream (S5 Illu): Allows touched to send a message to a sleeping target</td>
+      <td>Dream (S5 Illu): Allows the touched living creature to send a message to a sleeping target</td>
     </tr><tr style="text-align:left">
       <td>Enervation (S4 Necr): R60' Ranged touch attack inflicts 1d4 negative levels for 15 hr; an undead target instead gains 1d4x5 temporary hit points for 1 hr</td>
     </tr><tr style="text-align:left">
@@ -299,17 +299,17 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Fox's Cunning (S2 Tran): Gives touched +4 Intelligence (<b>save Will</b> DC 13 negates) for 15 min</td>
     </tr><tr style="text-align:left">
-      <td>Geas/Quest (S6 Ench): R60' Compels the target to complete a specified task within 15 days, suffering 3d6 HP and sickened (<b>save Fortitude</b> DC 17 HP only) for each 24 hr spent without obeying; the sickness ends 24 hr after resuming the task</td>
+      <td>Geas/Quest (S6 Ench): R60' Compels the living target to complete a specified task within 15 days, suffering 3d6 HP and sickened (<b>save Fortitude</b> DC 17 HP only) for each 24 hr spent without obeying; the sickness ends 24 hr after resuming the task</td>
     </tr><tr style="text-align:left">
       <td>Ghost Sound (S0 Illu): R60' Produces the sound volume of 20 humans (<b>save Will</b> DC 11 upon interaction disbelieves) for 15 rd</td>
     </tr><tr style="text-align:left">
       <td>Hideous Laughter (S2 Ench): R60' Causes a target with an Intelligence of at least 3 to fall into uncontrollable laughter (<b>save Will</b> DC 13 negates, creatures of a different type than the caster have +4 on the save) for 15 rd</td>
     </tr><tr style="text-align:left">
-      <td>Hold Monster (S5 Ench): R250' Paralyzes the target creature (<b>save Will</b> DC 16 negates; additional saves each rd end) for 15 rd</td>
+      <td>Hold Monster (S5 Ench): R250' Paralyzes the living target (<b>save Will</b> DC 16 negates; additional saves each rd end) for 15 rd</td>
     </tr><tr style="text-align:left">
       <td>Identify (S1 Divi): Reveals the magic properties of a touched, non-artifact object</td>
     </tr><tr style="text-align:left">
-      <td>Insanity (S7 Ench): R250' Permanently causes the target to randomly: 10% attack the caster; 10% act normally; 30% babble; 20% flee; 30% attack the nearest creature (<b>save Will</b> DC 18 negates)</td>
+      <td>Insanity (S7 Ench): R250' Permanently causes the living target to randomly: 10% attack the caster; 10% act normally; 30% babble; 20% flee; 30% attack the nearest creature (<b>save Will</b> DC 18 negates)</td>
     </tr><tr style="text-align:left">
       <td>Keen Edge (S3 Tran): R60' Doubles the threat range of the target piercing or slashing weapon or collection of up to 50 projectiles (<b>save Will</b> DC 14 negates) for 150 min</td>
     </tr><tr style="text-align:left">
@@ -343,11 +343,11 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Solid Fog (S4 Conj): R250' Creates a 20' radius, 20' high cylinder of fog that obscures vision, giving a 20% miss chance on attacks within 5' and a 50% miss chance on more distant attacks, slows movement to 5', prevents ranged attacks, and inflicts -2 melee attacks and damage for 15 min</td>
     </tr><tr style="text-align:left">
-      <td>Spider Climb (S2 Tran): Gives touched a 20' climb Speed and the ability to climb walls and ceilings (<b>save Will</b> DC 13 negates) for 150 min; the target also retains its Dexterity bonus to Armor Class while climbing</td>
+      <td>Spider Climb (S2 Tran): Gives touched a 20' climb Speed and the ability to climb walls and ceilings, (<b>save Will</b> DC 13 negates) for 150 min; the target also retains its Dexterity bonus to Armor Class while climbing</td>
     </tr><tr style="text-align:left">
       <td>Stone Shape (S4 Tran): Reshapes 25 cubic feet of stone</td>
     </tr><tr style="text-align:left">
-      <td>Suggestion (S3 Ench): R60' Causes the target to follow a reasonable suggestion (<b>save Will</b> DC 14 negates) for up to 15 hr</td>
+      <td>Suggestion (S3 Ench): R60' Causes the living target to follow a reasonable suggestion (<b>save Will</b> DC 14 negates) for up to 15 hr</td>
     </tr><tr style="text-align:left">
       <td>Summon Monster III (S3 Conj): R60' Summons 1 3rd-level, 1d3 2nd-level, or 1d4+1 1st-level creatures that fight foes and obey orders for 15 rd</td>
     </tr><tr style="text-align:left">
@@ -357,7 +357,7 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Unseen Servant (S1 Conj): R60' Creates an invisible servant with Strength 2 and a 15' Speed that can perform simple tasks for 15 hr</td>
     </tr><tr style="text-align:left">
-      <td>Vampiric Touch (S3 Necr): Melee touch inflicts 7d6 HP and gives self the same number of temporary hit points for 1 hr</td>
+      <td>Vampiric Touch (S3 Necr): Melee touch inflicts 7d6 HP on the living target and gives self the same number of temporary hit points for 1 hr</td>
     </tr></table>
 </td>
   </tr><tr style="text-align:center">

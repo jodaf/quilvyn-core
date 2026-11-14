@@ -277,9 +277,9 @@ var attributes = {
   </tr><tr style="text-align:center">
     <td><b>Spells</b>:<br/>    <table id="Spells" style="width:100%">
     <tr style="text-align:left">
-      <td>Acid Fog (W6 Conj): R240' Creates a 20' radius, 20' high cylinder of fog that obscures vision, giving a 20% miss chance on attacks within 5' and a 50% miss chance on more distant attacks, slows to 5', and inflicts -2 attacks, -2 damage, and 2d6 HP acid per rd for 14 rd</td>
+      <td>Acid Fog (W6 Conj): R240' Creates a 20' radius, 20' high cylinder of fog that obscures vision, giving a 20% miss chance on attacks within 5' and a 50% miss chance on more distant attacks, slows movement to 5', and inflicts -2 attacks, -2 damage, and 2d6 HP acid per rd for 14 rd</td>
     </tr><tr style="text-align:left">
-      <td>Atonement (C5 Abju): Restores alignment and holy powers to touched</td>
+      <td>Atonement (C5 Abju): Restores alignment and holy powers to the touched living creature</td>
     </tr><tr style="text-align:left">
       <td>Bestow Curse (W4 Necr): Touched permanently suffers a choice of -6 to an ability, -4 attacks, saves, and checks, or a 50% chance of losing its action each rd (<b>save Will</b> DC 16 negates)</td>
     </tr><tr style="text-align:left">
@@ -287,11 +287,11 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Blink (W3 Tran): Makes self ethereal randomly for 14 rd, allowing passage through solid objects (50% chance per 5' of being pushed out, taking 1d6 HP damage per 5' traveled), reducing damage from falling and area attacks by half, inflicting a 50% miss chance on foe attacks and targeted spells (reduced to 20% if an attacker can strike ethereal or see invisible creatures), inflicting a 20% chance of misfire on self spells, and giving self attacks +2 to hit and a 20% miss chance</td>
     </tr><tr style="text-align:left">
-      <td>Cause Fear (C1 Necr): R60' Causes a target with up to 5 HD to become frightened and flee for 1d4 rd (<b>save Will</b> DC 13 inflicts shaken for 1 rd)</td>
+      <td>Cause Fear (C1 Necr): R60' Causes a living target with up to 5 HD to become frightened and flee for 1d4 rd (<b>save Will</b> DC 13 inflicts shaken for 1 rd)</td>
     </tr><tr style="text-align:left">
       <td>Charm Person (W1 Ench): R60' Causes the target humanoid to treat self as a trusted friend (<b>save Will</b> DC 12 negates; +5 if being threatened) for 14 hr</td>
     </tr><tr style="text-align:left">
-      <td>Command (C1 Ench): R60' Causes the target to obey a command to approach, drop, fall, flee, or halt (<b>save Will</b> DC 12 negates) for 1 rd</td>
+      <td>Command (C1 Ench): R60' Causes the living target to obey a command to approach, drop, fall, flee, or halt (<b>save Will</b> DC 12 negates) for 1 rd</td>
     </tr><tr style="text-align:left">
       <td>Comprehend Languages (C1 Divi): Allows self to understand touched written text and words spoken in any language by touched creatures for 140 min</td>
     </tr><tr style="text-align:left">
@@ -319,7 +319,7 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Dimension Door (W4 Conj): Teleports self, held objects (<b>save Will</b> DC 15 negates), and 4 willing Medium creatures 960'</td>
     </tr><tr style="text-align:left">
-      <td>Doom (C1 Necr): R240' Makes the target shaken (<b>save Will</b> DC 13 negates), inflicting -2 attacks, damage, saves, and checks, for 14 min</td>
+      <td>Doom (C1 Necr): R240' Makes the living target shaken (<b>save Will</b> DC 13 negates), inflicting -2 attacks, damage, saves, and checks, for 14 min</td>
     </tr><tr style="text-align:left">
       <td>Endure Elements (W1 Abju): Allows touched to remain comfortable between -50F and 140F (<b>save Will</b> DC 12 negates) for 24 hr</td>
     </tr><tr style="text-align:left">
@@ -335,7 +335,7 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Freedom Of Movement (C4 Abju): Allows touched to ignore movement impediments, escape grapples, and move normally when underwater, (<b>save Will</b> DC 15 negates) for 140 min</td>
     </tr><tr style="text-align:left">
-      <td>Geas/Quest (C6 Ench): R60' Compels the target to complete a specified task within 14 days, suffering 3d6 HP and sickened (<b>save Fortitude</b> DC 17 HP only) for each 24 hr spent without obeying; the sickness ends 24 hr after resuming the task</td>
+      <td>Geas/Quest (C6 Ench): R60' Compels the living target to complete a specified task within 14 days, suffering 3d6 HP and sickened (<b>save Fortitude</b> DC 17 HP only) for each 24 hr spent without obeying; the sickness ends 24 hr after resuming the task</td>
     </tr><tr style="text-align:left">
       <td>Greater Dispel Magic (W6 Abju): R240' Allows a successful caster level check (+20 maximum) vs. a DC of 11 + caster level to cancel an ongoing targeted spell, suppress a magic item for 1d4 rd, cancel 1 spell on each creature in a 20' radius, or disrupt a foe's spell casting</td>
     </tr><tr style="text-align:left">
@@ -349,7 +349,7 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Hideous Laughter (W2 Ench): R60' Causes a target with an Intelligence of at least 3 to fall into uncontrollable laughter (<b>save Will</b> DC 13 negates, creatures of a different type than the caster have +4 on the save) for 14 rd</td>
     </tr><tr style="text-align:left">
-      <td>Hold Monster (W5 Ench): R240' Paralyzes the target creature (<b>save Will</b> DC 16 negates; additional saves each rd end) for 14 rd</td>
+      <td>Hold Monster (W5 Ench): R240' Paralyzes the living target (<b>save Will</b> DC 16 negates; additional saves each rd end) for 14 rd</td>
     </tr><tr style="text-align:left">
       <td>Inflict Minor Wounds (C0 Necr): Touched suffers 1 HP (<b>save Will</b> DC 12 negates); undead instead regain the same amount</td>
     </tr><tr style="text-align:left">
@@ -379,9 +379,9 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Owl's Wisdom (W2 Tran): Gives touched +4 Wisdom (<b>save Will</b> DC 13 Negates) for 14 min</td>
     </tr><tr style="text-align:left">
-      <td>Poison (C4 Necr): Touched suffers 1d10 points of temporary Constitution damage immediately and again after 1 min (<b>save Fortitude</b> DC 25 negates each)</td>
+      <td>Poison (C4 Necr): Touched living creature suffers 1d10 points of temporary Constitution damage immediately and again after 1 min (<b>save Fortitude</b> DC 25 negates each)</td>
     </tr><tr style="text-align:left">
-      <td>Polymorph (W4 Tran): Transforms the touched willing creature into a different creature with up to 14 HD for 14 min</td>
+      <td>Polymorph (W4 Tran): Transforms the touched willing living creature into a different creature with up to 14 HD for 14 min</td>
     </tr><tr style="text-align:left">
       <td>Prayer (C3 Ench): Gives allies within 40' +1 attacks, weapon damage, saves, and skill checks, and inflicts -1 of the same on foes, for 14 rd</td>
     </tr><tr style="text-align:left">
@@ -401,7 +401,7 @@ var attributes = {
     </tr><tr style="text-align:left">
       <td>Spell Resistance (C5 Abju): Gives touched SR 26 (<b>save Will</b> DC 16 negates) for 14 min</td>
     </tr><tr style="text-align:left">
-      <td>Spider Climb (W2 Tran): Gives touched a 20' climb Speed and the ability to climb walls and ceilings (<b>save Will</b> DC 13 negates) for 140 min; the target also retains its Dexterity bonus to Armor Class while climbing</td>
+      <td>Spider Climb (W2 Tran): Gives touched a 20' climb Speed and the ability to climb walls and ceilings, (<b>save Will</b> DC 13 negates) for 140 min; the target also retains its Dexterity bonus to Armor Class while climbing</td>
     </tr><tr style="text-align:left">
       <td>Summon Monster V (W5 Conj): R60' Summons 1 5th-level, 1d3 4th-level, or 1d4+1 lower-level creatures that fight foes and obey orders for 14 rd</td>
     </tr><tr style="text-align:left">
