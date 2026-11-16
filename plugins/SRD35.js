@@ -6005,7 +6005,7 @@ SRD35.abilityRules = function(rules) {
     'speed', '=', null,
     'runSpeedMultiplier', '*', null
   );
-  rules.defineRule('speed', 'abilityNotes.armorSpeedAdjustment', '+', null);
+  rules.defineRule('speed', 'baseSpeed', '=', null);
 
   rules.defineChoice('notes',
     'validationNotes.abilityMinimum:' +
@@ -6298,7 +6298,7 @@ SRD35.combatRules = function(rules, armors, shields, weapons) {
 
   rules.defineRule('abilityNotes.armorSpeedAdjustment',
     'armorWeight', '=', '"MediumHeavy".includes(source) ? -10 : null',
-    'abilityNotes.slow', '+', '5'
+    'baseSpeed', '+', 'source==20 ? 5 : null'
   );
   rules.defineRule('armorClassArmorModifier',
     'armorClassArmorEnhancementModifier', '+', null
@@ -6445,6 +6445,7 @@ SRD35.combatRules = function(rules, armors, shields, weapons) {
     ('saveNotes.dexterityReflexAdjustment', 'dexterityModifier', '=', null);
   rules.defineRule
     ('saveNotes.wisdomWillAdjustment', 'wisdomModifier', '=', null);
+  rules.defineRule('speed', 'abilityNotes.armorSpeedAdjustment', '+', null);
   rules.defineRule('weapons.Unarmed Strike', '', '=', '1');
 
 };
@@ -8937,7 +8938,7 @@ SRD35.raceRules = function(
   }
 
   rules.defineRule('size', raceLevel, '=', '"' + size + '"');
-  rules.defineRule('speed', raceLevel, '=', speed);
+  rules.defineRule('baseSpeed', raceLevel, '=', speed);
 
 };
 
