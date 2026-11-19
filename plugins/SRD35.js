@@ -1972,7 +1972,7 @@ SRD35.RACES = {
     'Speed=20 ' +
     'Features=' +
       '"Dwarf Ability Adjustment",' +
-      '"Weapon Familiarity (Dwarven Urgosh; Dwarven Waraxe)",' +
+      '"Weapon Familiarity (Dwarven Urgrosh; Dwarven Waraxe)",' +
       '"Darkvision","Dodge Giants","Dwarf Crafts","Dwarf Enmity",' +
       '"Resist Poison","Resist Spells","Stability","Steady","Stonecunning" ' +
     'Languages=Common,Dwarven',
@@ -5296,7 +5296,7 @@ SRD35.WEAPONS = {
   'Dart':'Level=Simple Category=Ranged Damage=d4 Range=20 Properties=Thrown',
   'Dire Flail':
     'Level=Exotic Category=Two-Handed Damage=d8/d8 Properties=Double',
-  'Dwarven Urgosh':
+  'Dwarven Urgrosh':
     'Level=Exotic Category=Two-Handed Damage=d8/d6 Crit=3 Properties=Double',
   'Dwarven Waraxe':'Level=Exotic Category=One-Handed Damage=d10 Crit=3',
   'Falchion':'Level=Martial Category=Two-Handed Damage=2d4 Threat=18',
@@ -9529,7 +9529,7 @@ SRD35.weaponRules = function(
     properties = [];
   }
   properties.forEach(p => {
-    if(!(p+'').match(/^(Double|Projectile|Reach|Thrown)$/))
+    if(!SRD35.weaponRules.KNOWN_PROPERTIES.includes(p))
       console.log('Unrecognized property "' + p + '" for weapon ' + name);
   });
 
@@ -9753,6 +9753,9 @@ SRD35.weaponRules = function(
     rules.addChoice('exoticWeapons', name, '');
 
 };
+SRD35.weaponRules.KNOWN_PROPERTIES = [
+  'Double', 'Projectile', 'Reach', 'Thrown'
+];
 
 /*
  * Defines in #rules# the rules to grant the spells listed in #spellList# when
