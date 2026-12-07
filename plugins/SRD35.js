@@ -3333,7 +3333,7 @@ SRD35.SPELLS = {
     'School=Necromancy ' +
     'Level=S2,W2 ' +
     'Description=' +
-      '"Melee touch paralyzes a living humanoid and causes it to emit a stench (save Fortitude negates) that sickens creatures other than self in a 10\' radius (save Fortitude negates) for 1d6+2 rd"',
+      '"Melee touch attack paralyzes a living humanoid and causes it to emit a stench (save Fortitude negates) that sickens creatures other than self in a 10\' radius (save Fortitude negates) for 1d6+2 rd"',
   'Giant Vermin':
     'School=Transmutation ' +
     'Level=C4,D4 ' +
@@ -3425,7 +3425,7 @@ SRD35.SPELLS = {
     'School=Necromancy ' +
     'Level=C6,Destruction6 ' +
     'Description=' +
-      '"Melee touch inflicts %{lvl*10<?150} HP (save Will half), leaving the target with at least 1 hit point; undead instead regain the same amount"',
+      '"Melee touch attack inflicts %{lvl*10<?150} HP (save Will half), leaving the target with at least 1 hit point; undead instead regain the same amount"',
   'Haste':
     'School=Transmutation ' +
     'Level=B3,S3,W3 ' +
@@ -5017,7 +5017,7 @@ SRD35.SPELLS = {
     'School=Transmutation ' +
     'Level=S8,W8 ' +
     'Description=' +
-      '"Melee touch places the target into a permanent stasis that makes it invulnerable (save Fortitude negates)"',
+      '"Melee touch attack places the target into a permanent stasis that makes it invulnerable (save Fortitude negates)"',
   'Time Stop':
     'School=Transmutation ' +
     'Level=Trickery9,S9,W9 ' +
@@ -5038,12 +5038,12 @@ SRD35.SPELLS = {
     'School=Necromancy ' +
     'Level=Adept0,S0,W0 ' +
     'Description=' +
-      '"Melee touch inflicts fatigue (save Fortitude negates) for %{lvl} rd"',
+      '"Melee touch attack inflicts fatigue (save Fortitude negates) for %{lvl} rd"',
   'Touch Of Idiocy':
     'School="Enchantment (Compulsion) [Mind-Affecting]" ' +
     'Level=S2,W2 ' +
     'Description=' +
-      '"Melee touch inflicts on the living target 1d6 points of Intelligence, Wisdom, and Charisma damage for %{lvl*10} min"',
+      '"Melee touch attack inflicts on the living target 1d6 points of Intelligence, Wisdom, and Charisma damage for %{lvl*10} min"',
   'Transformation':
     'School=Transmutation ' +
     'Level=S6,W6 ' +
@@ -5135,7 +5135,7 @@ SRD35.SPELLS = {
     'School=Necromancy ' +
     'Level=S3,W3 ' +
     'Description=' +
-      '"Melee touch inflicts %{lvl//2<?10}d6 HP on the living target and gives self the same number of temporary hit points for 1 hr"',
+      '"Melee touch attack inflicts %{lvl//2<?10}d6 HP on the living target and gives self the same number of temporary hit points for 1 hr"',
   'Veil':
     'School="Illusion (Glamer)" ' +
     'Level=B6,S6,W6 ' +
@@ -5324,7 +5324,7 @@ SRD35.WEAPONS = {
   'Heavy Pick':'Level=Martial Category=One-Handed Damage=d6 Crit=4',
   'Heavy Shield':'Level=Martial Category=One-Handed Damage=d4',
   'Heavy Spiked Shield':'Level=Martial Category=One-Handed Damage=d6',
-  'Improvised':'Level=Exotic Category=Ranged Damage=d4 Range=10',
+  'Improvised':'Level=Exotic Category=Ranged Damage=d4 Range=10 Properties=Thrown',
   'Javelin':'Level=Simple Category=Ranged Damage=d6 Range=30 Properties=Thrown',
   'Kama':'Level=Exotic Category=Light Damage=d6',
   'Kukri':'Level=Martial Category=Light Damage=d4 Threat=18',
@@ -5361,7 +5361,7 @@ SRD35.WEAPONS = {
   'Repeating Light Crossbow':
     'Level=Exotic Category=Ranged Damage=d8 Threat=19 Range=80 ' +
     'Properties=Projectile',
-  'Sai':'Level=Exotic Category=Light Damage=d4 Range=10',
+  'Sai':'Level=Exotic Category=Light Damage=d4 Range=10 Properties=Thrown',
   'Sap':'Level=Martial Category=Light Damage=d6',
   'Scimitar':'Level=Martial Category=One-Handed Damage=d6 Threat=18',
   'Scythe':'Level=Martial Category=Two-Handed Damage=2d4 Crit=4',
